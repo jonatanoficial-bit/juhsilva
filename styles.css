@@ -1,0 +1,392 @@
+/*
+  styles.css - Global stylesheet for Juh Silva's official website
+
+  This stylesheet defines the visual language for the Juh Silva website. A warm
+  color palette inspired by the sertanejo gospel genre sets the tone: earthy
+  browns and golds paired with clean typography. The layout is responsive and
+  uses flexbox to ensure that content looks great on desktops, tablets and
+  mobile devices. Navigation is fixed to the top of the viewport to make
+  exploring the site intuitive and effortless.
+
+  Author: ChatGPT Web Designer
+  Date: October 2025
+*/
+
+:root {
+  --primary-color: #a35724;    /* Warm brown for accents */
+  --secondary-color: #f2e7d4;  /* Soft beige background */
+  --dark-color: #2a1f14;       /* Dark chocolate for text */
+  --light-color: #ffffff;      /* White for contrast */
+  --hover-color: #c36b34;      /* Lighter brown for hover states */
+  --transition-speed: 0.3s;
+  --max-width: 1200px;
+}
+
+/* Global resets */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--dark-color);
+  background-color: var(--secondary-color);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Header */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(42, 31, 20, 0.85);
+  color: var(--light-color);
+  z-index: 999;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.container {
+  width: 90%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 0;
+}
+
+header .logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--secondary-color);
+  text-decoration: none;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: var(--secondary-color);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color var(--transition-speed);
+}
+
+nav a:hover,
+nav a:focus {
+  color: var(--hover-color);
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background-image: linear-gradient(rgba(42, 31, 20, 0.6), rgba(42, 31, 20, 0.6)), url('assets/CD JUH Suilva.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--light-color);
+  padding: 0 20px;
+}
+
+.hero-content {
+  max-width: 800px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+.buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.buttons a {
+  padding: 12px 30px;
+  border-radius: 30px;
+  background: var(--primary-color);
+  color: var(--light-color);
+  text-decoration: none;
+  font-weight: 600;
+  transition: background var(--transition-speed);
+  border: none;
+}
+
+.buttons a:hover,
+.buttons a:focus {
+  background: var(--hover-color);
+}
+
+/* Section Styles */
+section {
+  padding: 80px 0;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: var(--primary-color);
+}
+
+.about-preview,
+.highlight-single {
+  background-color: var(--secondary-color);
+}
+
+.about-preview .content,
+.highlight-single .content {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  width: 90%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.about-preview img,
+.highlight-single img {
+  flex: 1 1 300px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.about-preview .text,
+.highlight-single .text {
+  flex: 1 1 400px;
+}
+
+.about-preview h2,
+.highlight-single h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: var(--primary-color);
+}
+
+.about-preview p,
+.highlight-single p {
+  margin-bottom: 20px;
+  font-size: 1rem;
+  color: var(--dark-color);
+}
+
+.about-preview a,
+.highlight-single a {
+  display: inline-block;
+  padding: 10px 25px;
+  border-radius: 20px;
+  background: var(--primary-color);
+  color: var(--light-color);
+  text-decoration: none;
+  font-weight: 600;
+  transition: background var(--transition-speed);
+}
+
+.about-preview a:hover,
+.highlight-single a:hover {
+  background: var(--hover-color);
+}
+
+/* About Page */
+.about-page {
+  padding-top: 120px;
+  width: 90%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  text-align: left;
+}
+
+.about-page .intro {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.about-page img {
+  flex: 1 1 350px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.about-page .text {
+  flex: 2 1 400px;
+}
+
+.about-page .text p {
+  margin-bottom: 20px;
+  font-size: 1rem;
+}
+
+/* Trabalho Page */
+.work-page {
+  padding-top: 120px;
+  width: 90%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.work-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.work-item {
+  background: var(--secondary-color);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.work-item h3 {
+  margin-bottom: 15px;
+  color: var(--primary-color);
+}
+
+.work-item iframe {
+  width: 100%;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Contact Page */
+.contact-page {
+  padding-top: 120px;
+  width: 90%;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.contact-info {
+  margin-bottom: 40px;
+}
+
+.contact-info h2 {
+  color: var(--primary-color);
+  margin-bottom: 15px;
+}
+
+.contact-info p {
+  margin-bottom: 10px;
+}
+
+.contact-info a {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+form input,
+form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+  width: 100%;
+}
+
+form textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+form button {
+  padding: 12px;
+  border: none;
+  background: var(--primary-color);
+  color: var(--light-color);
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background var(--transition-speed);
+}
+
+form button:hover {
+  background: var(--hover-color);
+}
+
+/* Footer */
+footer {
+  background: var(--dark-color);
+  color: var(--secondary-color);
+  text-align: center;
+  padding: 30px 20px;
+  margin-top: 40px;
+}
+
+footer p {
+  margin-bottom: 10px;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 10px;
+}
+
+.social-links a {
+  color: var(--secondary-color);
+  font-size: 1.4rem;
+  transition: color var(--transition-speed);
+}
+
+.social-links a:hover {
+  color: var(--hover-color);
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.4rem;
+  }
+  .work-grid {
+    grid-template-columns: 1fr;
+  }
+}
